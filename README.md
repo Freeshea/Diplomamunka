@@ -1,6 +1,6 @@
 # Robust CLIP-Based Detection of Out-of-Distribution (OOD) Data
 
-This repository contains the code of my work related to CMA-OoDD.
+This repository contains the code of my work related to CMA-OoDD and robust OOD detection.
 
 ## Running Inference (Slurm)
 
