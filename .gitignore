@@ -1,0 +1,9 @@
+ckpt/
+LOGS/
+sh_scripts/
+
+CMA-OoDD/data_dir/
+CMA-OoDD/Images/
+
+__pycache__/
+*.pyc
